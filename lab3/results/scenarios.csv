@@ -1,0 +1,4 @@
+scenario,status,status_meaning,objective,solve_s,dual_bound,branch_gap_pct,nodes,peak_mw,starts,unit_hours,selected_units,delta_vs_base
+base,optimal,Оптимальность доказана.,65283.0,0.021468583028763533,65283.0,0.0,1,253.0,2,27,G1 G2 G3,0.0
+shortage,optimal,Оптимальность доказана.,72108.0,0.009153959108516574,72108.0,0.0,1,253.0,4,27,G1 G2 G3 G4,6825.0
+stress,optimal,Оптимальность доказана.,83235.0,0.01458425004966557,83235.0,0.0,1,314.0,3,31,G1 G2 G3 G4,17952.0

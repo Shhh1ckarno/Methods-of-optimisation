@@ -1,0 +1,37 @@
+scenario,hour,demand_mw,required_reserve_mw,available_reserve_mw,selected_units
+base,1,135.0,17.0,120.0,G1 G2
+base,2,151.0,19.0,104.0,G1 G2
+base,3,173.0,21.0,82.0,G1 G2
+base,4,123.0,15.0,132.0,G1 G2
+base,5,233.0,28.0,112.0,G1 G2 G3
+base,6,253.0,31.0,92.0,G1 G2 G3
+base,7,241.0,29.0,104.0,G1 G2 G3
+base,8,217.0,27.0,38.0,G1 G2
+base,9,199.0,24.0,56.0,G1 G2
+base,10,189.0,23.0,66.0,G1 G2
+base,11,173.0,21.0,82.0,G1 G2
+base,12,138.0,17.0,117.0,G1 G2
+shortage,1,135.0,17.0,120.0,G1 G2
+shortage,2,151.0,19.0,104.0,G1 G2
+shortage,3,173.0,21.0,82.0,G1 G2
+shortage,4,123.0,15.0,27.0,G1
+shortage,5,233.0,28.0,72.0,G1 G3 G4
+shortage,6,253.0,31.0,52.0,G1 G3 G4
+shortage,7,241.0,29.0,64.0,G1 G3 G4
+shortage,8,217.0,27.0,88.0,G1 G3 G4
+shortage,9,199.0,24.0,41.0,G1 G3
+shortage,10,189.0,23.0,66.0,G1 G2
+shortage,11,173.0,21.0,82.0,G1 G2
+shortage,12,138.0,17.0,117.0,G1 G2
+stress,1,168.0,21.0,87.0,G1 G2
+stress,2,188.0,23.0,67.0,G1 G2
+stress,3,215.0,26.0,40.0,G1 G2
+stress,4,153.0,19.0,102.0,G1 G2
+stress,5,289.0,35.0,56.0,G1 G2 G3
+stress,6,314.0,38.0,96.0,G1 G2 G3 G4
+stress,7,299.0,36.0,46.0,G1 G2 G3
+stress,8,270.0,33.0,75.0,G1 G2 G3
+stress,9,247.0,30.0,98.0,G1 G2 G3
+stress,10,235.0,29.0,110.0,G1 G2 G3
+stress,11,215.0,26.0,40.0,G1 G2
+stress,12,172.0,21.0,83.0,G1 G2

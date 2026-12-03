@@ -1,0 +1,17 @@
+check,max_violation,violations,passed
+power_nonnegative,0.0,0,True
+power_physical_maximum,0.0,0,True
+online_nonnegative,0.0,0,True
+availability_and_online_upper,0.0,0,True
+start_nonnegative,0.0,0,True
+start_upper_bound,0.0,0,True
+demand_balance,0.0,0,True
+spinning_reserve,0.0,0,True
+minimum_output,0.0,0,True
+big_m,0.0,0,True
+start_lower,0.0,0,True
+start_requires_online,0.0,0,True
+start_requires_off_before,0.0,0,True
+objective_value,0.0,0,True
+online_binary,0.0,0,True
+start_binary,0.0,0,True

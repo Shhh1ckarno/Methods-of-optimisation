@@ -1,0 +1,24 @@
+{
+  "N": 1,
+  "Q": 1,
+  "Y": 26,
+  "variant": 11,
+  "seed": 10101,
+  "hour_length": 1,
+  "outage": {
+    "unit": "G2",
+    "from_hour": 5,
+    "to_hour": 9
+  },
+  "stress_demand_factor": 1.24,
+  "reserve_share": 0.12,
+  "loose_m_multiplier": 1000,
+  "scale_sizes": [
+    4,
+    10,
+    20,
+    40
+  ],
+  "scale_repeats": 3,
+  "scale_time_limit_s": 3.0
+}

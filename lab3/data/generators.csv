@@ -1,0 +1,5 @@
+unit,type,min_mw,max_mw,variable_per_mwh,online_per_hour,start_cost,initial_on
+G1,Угольный,60,150,21,750,1100,1
+G2,Парогазовый,30,105,30,135,750,0
+G3,Газовый,20,90,46,100,420,0
+G4,Пиковый,10,65,75,50,180,0

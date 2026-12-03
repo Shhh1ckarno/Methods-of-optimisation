@@ -1,0 +1,3 @@
+formulation,m_multiplier,lp_objective,lp_s,integrality_gap_pct,status,status_meaning,objective,solve_s,dual_bound,branch_gap_pct,nodes
+tight,1,62210.60952380952,0.0009510000236332417,4.938692129378027,optimal,Оптимальность доказана.,65283.0,0.021468583028763533,65283.0,0.0,1
+loose,1000,61442.92857142857,0.0010394579730927944,6.2498183564073955,optimal,Оптимальность доказана.,65283.0,0.014581749914214015,65283.0,0.0,1

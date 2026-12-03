@@ -1,0 +1,15 @@
+{
+  "variant": 11,
+  "seed": 10101,
+  "lp_objective": 62210.60952380952,
+  "milp_objective": 65283.0,
+  "integrality_gap_pct": 4.938692129378027,
+  "branch_gap_pct": 0.0,
+  "greedy_objective": 65628.0,
+  "greedy_gap_pct": 0.5284683608290061,
+  "loose_lp_objective": 61442.92857142857,
+  "loose_integrality_gap_pct": 6.2498183564073955,
+  "fractional_online_cells": 13,
+  "python": "3.12.15",
+  "highs": "1.16.0"
+}
