@@ -1,0 +1,2 @@
+initial_cost,savings,simplex_cost,highs_cost,simplex_pivots,highs_iterations,weighted_defect_pct,verified
+685917.5,64183.394948755486,621734.1050512445,621734.1050512446,2,3,1.9999999999999996,True

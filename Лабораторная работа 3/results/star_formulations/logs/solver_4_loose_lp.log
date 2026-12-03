@@ -1,0 +1,26 @@
+LP has 264 rows; 144 cols; 616 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 2e+05]
+  Cost    [2e+01, 1e+03]
+  Bound   [1e+00, 2e+02]
+  RHS     [1e+00, 3e+02]
+Presolving model
+264 rows, 144 cols, 616 nonzeros 0s
+Initial sweep identifies 0 + 4 + 1 = 5 / 264 empty + singleton + redundant rows
+Considering dependency of 9 equations in 36 variables with 45 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+246 rows, 137 cols, 590 nonzeros 0s
+Presolve reductions: rows 246(-18); columns 137(-7); nonzeros 590(-26) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     8.3160000000e+03 Pr: 24(9021.75) 0.0s
+         97     6.1442928571e+04 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 97
+Objective value     :  6.1442928571e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
